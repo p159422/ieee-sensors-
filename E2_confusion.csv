@@ -1,0 +1,4 @@
+,pred LOS,pred NLOS,pred jammed
+true LOS,9216,965,150
+true NLOS,2431,7606,180
+true jammed,75,70,5661
